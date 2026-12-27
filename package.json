@@ -1,0 +1,14 @@
+{
+  "name": "colab-usage-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private usage dashboard for the Qwen Colab gateway",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check server.mjs && node --check api/index.mjs && node --check lib/metrics.mjs && node --check public/app.js"
+  },
+  "license": "UNLICENSED"
+}
