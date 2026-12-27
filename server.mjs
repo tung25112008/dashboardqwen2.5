@@ -70,7 +70,7 @@ export function createHandler(config, { fetchImpl = fetch, now = Date.now, timeo
       const url = new URL(config.statsUrl);
       url.searchParams.set('minutes', minutes);
       url.searchParams.set('source', source);
-      const response = await fetchImpl(url, { headers: { Authorization: `Bearer ${config.apiKey}`, Accept: 'application/json' },
+      const response = await fetchImpl(url, { headers: { Authorization: `Bearer ${config.apiKey}`, Accept: 'application/json', 'ngrok-skip-browser-warning': '1' },
         redirect: 'error', signal: AbortSignal.timeout(timeoutMs) });
       if (!response.ok) {
         await response.body?.cancel();

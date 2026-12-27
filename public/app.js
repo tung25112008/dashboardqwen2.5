@@ -77,7 +77,7 @@ function notify(message = '') {
 
 function schedule() {
   clearTimeout(timer);
-  if (authenticated && $('auto-refresh').checked && !document.hidden) timer = setTimeout(load, 15000);
+  if (authenticated && $('auto-refresh').checked && !document.hidden) timer = setTimeout(load, 60000);
 }
 
 async function load() {

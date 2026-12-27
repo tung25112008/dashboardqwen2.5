@@ -111,6 +111,7 @@ test('HTTP: password gate, same-origin login, private proxy, filter forwarding a
   }, async (url, options) => {
     requests++;
     assert.equal(options.headers.Authorization, `Bearer ${env.COLAB_API_KEY}`);
+    assert.equal(options.headers['ngrok-skip-browser-warning'], '1');
     assert.equal(options.redirect, 'error'); assert.equal(url.searchParams.get('source'), 'api');
     await new Promise((resolve) => setTimeout(resolve, 15));
     return new Response(JSON.stringify(fixture()));

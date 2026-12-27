@@ -61,6 +61,8 @@ Không đưa `.env` chứa khóa thật lên GitHub. Không cần nhập khóa C
 
 ## Nối với notebook Colab hiện tại
 
+Đã có hướng dẫn và bản sao các ô khởi động lại bằng **ngrok hostname cố định** trong [colab/README.md](colab/README.md). Cách này dùng hai Colab Secrets để giữ cả authtoken ngrok và khóa gateway qua các lần tạo runtime; không nhúng khóa trong notebook hoặc repo.
+
 Luồng số liệu:
 
 ```text
@@ -89,7 +91,7 @@ Dashboard chỉ gọi endpoint `/stats`, không gửi câu hỏi cho model, khô
 - Tỷ lệ lượt cache hit; tỷ lệ token tái dùng; token đọc cache; đầu vào chưa cache khi có đủ dữ liệu.
 - Tổng hợp theo model và tìm/lọc các yêu cầu gần nhất.
 - Sáng/tối, bố cục điện thoại, xuất JSON số liệu đang xem và CSV các dòng lịch sử đã lọc.
-- Làm mới 15 giây khi trang đang hiển thị; ngừng tự làm mới khi tab bị ẩn hoặc bỏ chọn. Backend gộp các lượt lấy đồng thời và cache kết quả 5 giây.
+- Làm mới 60 giây khi trang đang hiển thị; ngừng tự làm mới khi tab bị ẩn hoặc bỏ chọn. Backend gộp các lượt lấy đồng thời và cache kết quả 5 giây.
 - Khi Colab mất kết nối, hiển thị cảnh báo. Nếu tab đã có số liệu, giữ bản cũ và ghi rõ chưa cập nhật; nếu chưa có thì hiển thị trống.
 
 Mật khẩu dashboard cho phép xem thống kê chung của nguồn. Bản này **không chia quyền thống kê theo từng API key/người dùng**. Không trả khóa Colab, prompt hay nội dung trả lời về trình duyệt.
