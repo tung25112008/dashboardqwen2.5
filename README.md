@@ -61,7 +61,7 @@ Không đưa `.env` chứa khóa thật lên GitHub. Không cần nhập khóa C
 
 ## Nối với notebook Colab hiện tại
 
-Đã có hướng dẫn và bản sao các ô khởi động lại bằng **ngrok hostname cố định** trong [colab/README.md](colab/README.md). Cách này dùng hai Colab Secrets để giữ cả authtoken ngrok và khóa gateway qua các lần tạo runtime; không nhúng khóa trong notebook hoặc repo.
+Đường chính hiện dùng **VPS Solare + DuckDNS**, không đi qua ngrok. Xem [hướng dẫn khởi động lại Colab](colab/VPS_DUCKDNS.md). Khóa gateway và xác thực tunnel đọc từ Colab Secrets, không nhúng trong mã. Hết quota GPU Colab thì model vẫn ngừng, dù relay VPS và dashboard còn hoạt động.
 
 Luồng số liệu:
 

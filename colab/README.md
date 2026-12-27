@@ -1,5 +1,7 @@
 # Khởi động lại Colab với cùng URL và API key
 
+**Cấu hình chính đã chuyển sang VPS Solare + DuckDNS. Xem [VPS_DUCKDNS.md](VPS_DUCKDNS.md).** Phần bên dưới giữ lại hướng dẫn ngrok dự phòng, không phải đường chính hiện tại.
+
 Notebook đã cấu hình dùng dev domain ngrok cố định của tài khoản:
 
 `https://cussed-celtic-aftermost.ngrok-free.dev`

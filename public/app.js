@@ -103,10 +103,10 @@ async function load() {
     $('status-dot').className = 'status-dot offline';
     text('connection-label', 'Chưa lấy được số liệu');
     const messages = {
-      COLAB_AUTH: 'Gateway từ chối khóa truy cập. Kiểm tra COLAB_API_KEY trên Render rồi triển khai lại.',
+      COLAB_AUTH: 'Gateway từ chối khóa truy cập. Kiểm tra COLAB_API_KEY trên dịch vụ triển khai dashboard rồi triển khai lại.',
       SETUP_REQUIRED: 'Chưa cấu hình đủ biến môi trường trên dịch vụ triển khai. Cần URL, khóa Colab, mật khẩu dashboard và SESSION_SECRET.',
       STATS_SCHEMA: 'Nguồn chưa có định dạng thống kê dashboard. Cần dùng gateway Colab có module qwen_metrics.py.',
-      COLAB_OFFLINE: 'Chưa kết nối được Colab. Kiểm tra runtime, gateway, đường hầm và COLAB_BASE_URL trên Render.',
+      COLAB_OFFLINE: 'Colab hoặc model chưa sẵn sàng. Kiểm tra quota GPU, runtime, gateway, tunnel và COLAB_BASE_URL của dashboard.',
     };
     notify((messages[error.message] || 'Kết nối bị gián đoạn. Thử làm mới sau ít giây.') + (data ? ' Các số bên dưới là bản đồng bộ cũ, chưa phải số liệu hiện tại.' : ''));
   } finally {
